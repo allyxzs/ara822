@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 328" width="980" height="328" role="img" aria-label="Mapa de falas por personagem">
+<rect width="980" height="328" fill="#14181f"/>
+<text x="130" y="38" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#f2ead8">Mapa de falas — A Última Balsa (demo)</text>
+<text x="130" y="62" font-family="monospace" font-size="13" fill="#9fb0c3">cada bloco é uma fala na sua janela original; a cor é a sincronia (verde ok · vermelho longa · âmbar curta)</text>
+<line x1="130.0" y1="78" x2="130.0" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="130.0" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">0s</text>
+<line x1="225.3" y1="78" x2="225.3" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="225.3" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">5s</text>
+<line x1="320.7" y1="78" x2="320.7" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="320.7" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">10s</text>
+<line x1="416.0" y1="78" x2="416.0" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="416.0" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">15s</text>
+<line x1="511.4" y1="78" x2="511.4" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="511.4" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">20s</text>
+<line x1="606.7" y1="78" x2="606.7" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="606.7" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">25s</text>
+<line x1="702.1" y1="78" x2="702.1" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="702.1" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">30s</text>
+<line x1="797.4" y1="78" x2="797.4" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="797.4" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">35s</text>
+<line x1="892.8" y1="78" x2="892.8" y2="288" stroke="#2a3242" stroke-width="1"/>
+<text x="892.8" y="308" text-anchor="middle" font-family="monospace" font-size="12" fill="#9fb0c3">40s</text>
+<text x="118" y="113.0" text-anchor="end" font-family="Georgia, serif" font-size="16" fill="#7fb3d5">Marina</text>
+<rect x="130" y="86" width="820" height="44" fill="#1c222d" stroke="#2a3242"/>
+<text x="118" y="175.0" text-anchor="end" font-family="Georgia, serif" font-size="16" fill="#f2c879">Barqueiro</text>
+<rect x="130" y="148" width="820" height="44" fill="#1c222d" stroke="#2a3242"/>
+<text x="118" y="237.0" text-anchor="end" font-family="Georgia, serif" font-size="16" fill="#c39bd3">Tomás</text>
+<rect x="130" y="210" width="820" height="44" fill="#1c222d" stroke="#2a3242"/>
+<rect x="168.1" y="91" width="57.2" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="196.7" y="113" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#1</text>
+<rect x="244.4" y="153" width="47.7" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="268.3" y="175" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#2</text>
+<rect x="311.2" y="91" width="76.3" height="34" rx="4" fill="#d64541" opacity="0.88"/>
+<text x="349.3" y="113" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#3</text>
+<text x="349.3" y="87" text-anchor="middle" font-family="monospace" font-size="11" fill="#d64541">17.2 cps</text>
+<rect x="406.5" y="153" width="38.1" height="34" rx="4" fill="#e0a458" opacity="0.88"/>
+<text x="425.6" y="175" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#4</text>
+<text x="425.6" y="149" text-anchor="middle" font-family="monospace" font-size="11" fill="#e0a458">4.0 cps</text>
+<rect x="463.7" y="215" width="66.7" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="497.1" y="237" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#5</text>
+<rect x="549.5" y="91" width="66.7" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="582.9" y="113" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#6</text>
+<rect x="635.3" y="153" width="66.7" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="668.7" y="175" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#7</text>
+<rect x="721.2" y="215" width="76.3" height="34" rx="4" fill="#d64541" opacity="0.88"/>
+<text x="759.3" y="237" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#8</text>
+<text x="759.3" y="211" text-anchor="middle" font-family="monospace" font-size="11" fill="#d64541">13.0 cps</text>
+<rect x="816.5" y="91" width="38.1" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="835.6" y="113" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#9</text>
+<rect x="873.7" y="153" width="76.3" height="34" rx="4" fill="#3f9e6b" opacity="0.88"/>
+<text x="911.9" y="175" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#14181f">#10</text>
+</svg>
